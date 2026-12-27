@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 190">
+<defs>
+<linearGradient id="shell" x2="0" y2="1">
+<stop stop-color="#669cff"/><stop offset=".12" stop-color="#a4d0ff"/><stop offset=".25" stop-color="#659fff"/><stop offset=".48" stop-color="#347bfa"/><stop offset=".78" stop-color="#1653cb"/><stop offset="1" stop-color="#0c3499"/>
+</linearGradient>
+<linearGradient id="rim" x2=".4" y2="1"><stop stop-color="#e9f7ff"/><stop offset=".42" stop-color="#88c0ff"/><stop offset="1" stop-color="#4277e4"/></linearGradient>
+<linearGradient id="hole" x2=".4" y2="1"><stop stop-color="#0a2e86"/><stop offset=".5" stop-color="#1247bb"/><stop offset="1" stop-color="#4b8bfa"/></linearGradient>
+<filter id="shade" x="-50%" width="200%" y="-80%" height="260%"><feGaussianBlur stdDeviation="8"/></filter>
+<g id="pipe">
+<path fill="url(#shell)" d="M0-26H150a17 26 0 0 1 0 52H0Z"/>
+<path fill="url(#shell)" d="M0-30H26C35-30 35-26 39-26V26C35 26 35 30 26 30H0Z"/>
+<path fill="none" stroke="#1444b2" opacity=".55" stroke-width="2" d="M24-30a20 30 0 0 1 0 60M145-26a17 26 0 0 1 0 52"/>
+<path fill="none" stroke="#cbe8ff" opacity=".7" d="M26-30a20 30 0 0 1 0 60M141-26a17 26 0 0 1 0 52"/>
+<ellipse rx="20" ry="30" fill="url(#rim)" stroke="#bbe4ff"/>
+<ellipse rx="16.4" ry="25.4" fill="url(#hole)"/>
+<path d="M-11 19Q6 31 15 10" fill="none" stroke="#85bbff" opacity=".5"/>
+</g></defs>
+<ellipse cx="155" cy="140" rx="110" ry="23" fill="#4075d2" opacity=".24" filter="url(#shade)" transform="rotate(-12 155 140)"/>
+<g transform="translate(64 119) rotate(-21)">
+<use href="#pipe"/><use href="#pipe" x="44" y="30"/><use href="#pipe" x="23" y="-31"/>
+</g></svg>
